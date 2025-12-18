@@ -1,0 +1,246 @@
+*{
+    background-color: rgb(3, 2, 23);
+    margin:0;
+    padding:0;
+}
+html, body {
+  overflow-x: hidden;
+  margin:0;
+  padding: 0;
+  font-family:"Poppins", sans-serif;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+.header{
+    background-color:black;
+    color:blueviolet;
+    display:flex;
+    font-size: larger;
+    height:50px;
+    width:15000px;
+}
+a{
+   display:flex;
+   color:whitesmoke;
+   background-color:rgb(13, 5, 52);
+   text-decoration:none;
+   align-items: center;
+   /* gap:66px; */
+   font-family:"Poppins", sans-serif;
+   padding:45px;
+   padding-left:45px;
+   
+   
+}
+#akhil{
+    font-size: 26px;
+    color:blueviolet;
+}
+pre{
+    margin:40px;
+    padding:65px;
+    position:relative;
+    top:120px;
+    color:aliceblue;
+    font-family:"Poppins", sans-serif;
+    text-align:left;
+    font-size: 3rem;
+    
+}
+.name{
+    color:rgb(121, 40, 197);
+}
+#role{
+    color:rgb(121, 40, 197);
+    font-family:"Poppins", sans-serif;
+    position:relative;
+    top:120px;
+    text-align:left;
+    margin-left: 35px;
+    margin-top:-106px; 
+    font-size:3rem;
+}
+#bres{
+    background-color: aliceblue;
+    color: black;
+    margin-top:210px;
+    margin-left:225px;
+    max-block-size: 1px;
+    width:200px;
+    background-color:blueviolet;
+    color:white;
+}
+
+img{
+    background-color: rgba(0, 0, 0, 0.362);
+    margin-left: 970px;
+    height:auto;
+    width:450px;
+    position: relative;
+    top: -390px;
+
+ }
+hr{
+    border-color: rgb(114, 34, 189);
+    border-width: 2px;
+}
+#photo{
+   height:230px;
+   width:220px;
+   position:relative;
+   left:-756px;
+   top:90px;
+
+}
+#about{
+    display:flex;
+    font-family: "Poppins", sans-serif;
+    font-size: 52px;
+    color:#f0f8ff;
+    margin-top: -180px;
+    margin-left: 580px;
+    overflow-x: hidden;
+}
+
+#pabout
+{
+    height:230px;
+    width:900px;
+    margin-left:400px;
+    background-color: rgb(28, 14, 66);
+    font-size:35px;
+    font-family: "Poppins", sans-serif;
+    color:aliceblue;
+    text-align: center,justify;
+    border-radius:15px;
+    border-color:rgb(231, 20, 132);
+    position:absolute;
+    top:500px;
+    right:50px;
+    margin-top: 700px;
+}
+#pabout:hover {
+    transform: translateY(-5px);
+    box-shadow: 20px 20px 85px rgba(138,43,226,0.4);
+    transition: 0.3s ease;
+}
+h2{
+    display:flex;
+    color:#f0f8ff;
+    font-size: 60px;
+    font-family: "Poppins", sans-serif;
+    margin-top: 35px;
+    margin-left:105px;
+}
+/* #ed{
+    height:500px;
+    width:1800px;
+    background-color: rgb(22, 15, 44);
+} */
+#education{
+    border-color: blueviolet;
+    
+}
+#edu{
+    background-color: rgb(11, 3, 58);
+    border-radius: 15px;
+    display:flex;
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    color:hsl(225, 100%, 99%);
+    height:300px;
+    width:1000px;
+    text-align: justify;
+    position:sticky;
+    top:45px;
+    
+    
+}
+#edu:hover {
+    transform: translateY(-5px);
+    box-shadow: 20px 20px 85px rgba(138,43,226,0.4);
+    transition: 0.3s ease;
+}
+#heads{
+    display:flex;
+    color:#f0f8ff;
+    font-size: 60px;
+    font-family: "Poppins", sans-serif;
+    
+}
+#tskills span{
+    border-radius: 15px;
+    background-color: blueviolet;
+    color:aliceblue;
+    font-size: larger;
+    text-align: center;
+    box-sizing: border-box;
+    display:inline-flex;
+    position:relative;
+    top:45px;
+    padding:16px 45px;
+    margin: 75px;
+    font-weight: bold;
+}
+#tskills span:hover {
+    transform: translateY(-10px);
+    box-shadow: 20px 20px 85px rgba(138,43,226,0.4);
+    transition: 0.3s ease;
+    
+}
+#pname{
+    color:#f0f8ff;
+    font-size: 60px;
+    font-family: "Poppins", sans-serif;
+}
+#Projects {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+
+}
+
+.pj {
+    padding: 25px;               
+    color: #f0f8ff;
+    border-radius: 15px;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    width: 320px;                 
+    box-sizing: border-box;
+    border: 1px solid #8a2be2;
+   
+}
+
+.pj:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(138,43,226,0.4);
+    transition: 0.3s ease;
+}
+.contact-item{
+    font-size: large;
+    color:rgb(56, 143, 218);
+    margin-left:120px;
+}
+#item{
+    display:contents;
+    color:aliceblue;;
+    line-height: 3.6;
+    align-items: normal;
+    
+}
+#copy{
+    color:#f0f8ff;
+    font-family: "Poppins", sans-serif;
+    font-size: small;
+    text-align: center;
+}
+
+
+
